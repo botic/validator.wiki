@@ -589,8 +589,8 @@ Passes if the value matched the given regular expression.
 <a name="Validation+optional"></a>
 
 ### validation.optional(defaultValue) ⇒ [<code>Validation</code>](#Validation)
-Make the validation optional. If not default is provided,
-the validation will stop and the value is set to the empty string.
+Marks the validation of a key as optional. If provided and if a key is not defined, the validation's
+value will be replaced with the `defaultValue`.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
