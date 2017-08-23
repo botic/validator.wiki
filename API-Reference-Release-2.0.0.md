@@ -152,43 +152,43 @@ and provide various methods for validating its value.
 
 * [Validation](#Validation)
     * [new Validation(validation, stopOnFail)](#new_Validation_new)
-    * [.optional(defaultValue)](#Validation+optional) ⇒ [<code>Validation</code>](#Validation)
+    * [.hasLength(length, message)](#Validation+hasLength) ⇒ [<code>Validation</code>](#Validation)
+    * [.hasLengthBetween(minLength, maxLength, message)](#Validation+hasLengthBetween) ⇒ [<code>Validation</code>](#Validation)
+    * [.hasMaxLength(maxLength, message)](#Validation+hasMaxLength) ⇒ [<code>Validation</code>](#Validation)
+    * [.hasMinLength(minLength, message)](#Validation+hasMinLength) ⇒ [<code>Validation</code>](#Validation)
+    * [.hasValue(message)](#Validation+hasValue) ⇒ [<code>Validation</code>](#Validation)
     * [.isAlpha(message)](#Validation+isAlpha) ⇒ [<code>Validation</code>](#Validation)
     * [.isAlphanumeric(message)](#Validation+isAlphanumeric) ⇒ [<code>Validation</code>](#Validation)
     * [.isDateFormat(message)](#Validation+isDateFormat) ⇒ [<code>Validation</code>](#Validation)
-    * [.isUrl(message)](#Validation+isUrl) ⇒ [<code>Validation</code>](#Validation)
-    * [.isEmail(message)](#Validation+isEmail) ⇒ [<code>Validation</code>](#Validation)
-    * [.isFileName(message)](#Validation+isFileName) ⇒ [<code>Validation</code>](#Validation)
-    * [.isHexColor(message)](#Validation+isHexColor) ⇒ [<code>Validation</code>](#Validation)
-    * [.isNumeric(message)](#Validation+isNumeric) ⇒ [<code>Validation</code>](#Validation)
-    * [.isString(message)](#Validation+isString) ⇒ [<code>Validation</code>](#Validation)
-    * [.isInt(message)](#Validation+isInt) ⇒ [<code>Validation</code>](#Validation)
-    * [.isFloat(message)](#Validation+isFloat) ⇒ [<code>Validation</code>](#Validation)
-    * [.isNumber(message)](#Validation+isNumber) ⇒ [<code>Validation</code>](#Validation)
-    * [.hasMinLength(minLength, message)](#Validation+hasMinLength) ⇒ [<code>Validation</code>](#Validation)
-    * [.hasMaxLength(maxLength, message)](#Validation+hasMaxLength) ⇒ [<code>Validation</code>](#Validation)
-    * [.hasLengthBetween(minLength, maxLength, message)](#Validation+hasLengthBetween) ⇒ [<code>Validation</code>](#Validation)
-    * [.hasLength(length, message)](#Validation+hasLength) ⇒ [<code>Validation</code>](#Validation)
-    * [.isEqual(obj, message)](#Validation+isEqual) ⇒ [<code>Validation</code>](#Validation)
-    * [.isStrictEqual(obj, message)](#Validation+isStrictEqual) ⇒ [<code>Validation</code>](#Validation)
-    * [.isTrue(message)](#Validation+isTrue) ⇒ [<code>Validation</code>](#Validation)
-    * [.isFalse(message)](#Validation+isFalse) ⇒ [<code>Validation</code>](#Validation)
     * [.isDefined(message)](#Validation+isDefined) ⇒ [<code>Validation</code>](#Validation)
-    * [.hasValue(message)](#Validation+hasValue) ⇒ [<code>Validation</code>](#Validation)
-    * [.isNotNull(message)](#Validation+isNotNull) ⇒ [<code>Validation</code>](#Validation)
-    * [.isStrictNotNull(message)](#Validation+isStrictNotNull) ⇒ [<code>Validation</code>](#Validation)
-    * [.isNull(message)](#Validation+isNull) ⇒ [<code>Validation</code>](#Validation)
-    * [.isStrictNull(message)](#Validation+isStrictNull) ⇒ [<code>Validation</code>](#Validation)
+    * [.isEmail(message)](#Validation+isEmail) ⇒ [<code>Validation</code>](#Validation)
+    * [.isEqual(obj, message)](#Validation+isEqual) ⇒ [<code>Validation</code>](#Validation)
+    * [.isFalse(message)](#Validation+isFalse) ⇒ [<code>Validation</code>](#Validation)
+    * [.isFileName(message)](#Validation+isFileName) ⇒ [<code>Validation</code>](#Validation)
+    * [.isFloat(message)](#Validation+isFloat) ⇒ [<code>Validation</code>](#Validation)
     * [.isGreaterThan(right, message)](#Validation+isGreaterThan) ⇒ [<code>Validation</code>](#Validation)
+    * [.isHexColor(message)](#Validation+isHexColor) ⇒ [<code>Validation</code>](#Validation)
+    * [.isInt(message)](#Validation+isInt) ⇒ [<code>Validation</code>](#Validation)
     * [.isLessThan(right, message)](#Validation+isLessThan) ⇒ [<code>Validation</code>](#Validation)
     * [.isNaN(message)](#Validation+isNaN) ⇒ [<code>Validation</code>](#Validation)
     * [.isNotNaN(message)](#Validation+isNotNaN) ⇒ [<code>Validation</code>](#Validation)
+    * [.isNull(message)](#Validation+isNull) ⇒ [<code>Validation</code>](#Validation)
+    * [.isNotNull(message)](#Validation+isNotNull) ⇒ [<code>Validation</code>](#Validation)
+    * [.isNumeric(message)](#Validation+isNumeric) ⇒ [<code>Validation</code>](#Validation)
+    * [.isNumber(message)](#Validation+isNumber) ⇒ [<code>Validation</code>](#Validation)
+    * [.isStrictEqual(obj, message)](#Validation+isStrictEqual) ⇒ [<code>Validation</code>](#Validation)
+    * [.isStrictNotNull(message)](#Validation+isStrictNotNull) ⇒ [<code>Validation</code>](#Validation)
+    * [.isStrictNull(message)](#Validation+isStrictNull) ⇒ [<code>Validation</code>](#Validation)
+    * [.isString(message)](#Validation+isString) ⇒ [<code>Validation</code>](#Validation)
+    * [.isTrue(message)](#Validation+isTrue) ⇒ [<code>Validation</code>](#Validation)
+    * [.isUrl(message)](#Validation+isUrl) ⇒ [<code>Validation</code>](#Validation)
     * [.matches(regex, message)](#Validation+matches) ⇒ [<code>Validation</code>](#Validation)
+    * [.optional(defaultValue)](#Validation+optional) ⇒ [<code>Validation</code>](#Validation)
     * [.passes(func, message)](#Validation+passes) ⇒ [<code>Validation</code>](#Validation)
+    * [.toBoolean(strictTrue)](#Validation+toBoolean) ⇒ [<code>Validation</code>](#Validation)
     * [.toDate(format, locale, timezone, lenient)](#Validation+toDate) ⇒ [<code>Validation</code>](#Validation)
     * [.toFloat()](#Validation+toFloat) ⇒ [<code>Validation</code>](#Validation)
     * [.toInt()](#Validation+toInt) ⇒ [<code>Validation</code>](#Validation)
-    * [.toBoolean(strictTrue)](#Validation+toBoolean) ⇒ [<code>Validation</code>](#Validation)
     * [.toValue(converter)](#Validation+toValue) ⇒ [<code>Validation</code>](#Validation)
     * [.getValue()](#Validation+getValue) ⇒
 
@@ -202,18 +202,70 @@ and provide various methods for validating its value.
 | validation | <code>Object</code> | An object containing the name of the property,        the value, a validity state and an array of messages. |
 | stopOnFail | <code>Boolean</code> | If false the all validation method calls in a chain will be executed (optional, defaults to true) |
 
-<a name="Validation+optional"></a>
+<a name="Validation+hasLength"></a>
 
-### validation.optional(defaultValue) ⇒ [<code>Validation</code>](#Validation)
-Make the validation optional. If not default is provided,
-the validation will stop and the value is set to the empty string.
+### validation.hasLength(length, message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value has the given length.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| defaultValue | <code>\*</code> | an optional default value for the given validation |
+| length | <code>Number</code> | The required length of value |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+hasLengthBetween"></a>
+
+### validation.hasLengthBetween(minLength, maxLength, message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value's length is between the minLength and maxLength.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| minLength | <code>Number</code> | The minimal length of value |
+| maxLength | <code>Number</code> | The maximum length of value |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+hasMaxLength"></a>
+
+### validation.hasMaxLength(maxLength, message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value's length is not longer than maxLength.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| maxLength | <code>Number</code> | The maximum length of value |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+hasMinLength"></a>
+
+### validation.hasMinLength(minLength, message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value's length is not shorter than minLength.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| minLength | <code>Number</code> | The minimal length of value |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+hasValue"></a>
+
+### validation.hasValue(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is not undefined, not null or the not empty string.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
 
 <a name="Validation+isAlpha"></a>
 
@@ -251,10 +303,10 @@ Passes if the value is a valid date format pattern.
 | --- | --- | --- |
 | message | <code>String</code> | The failure message |
 
-<a name="Validation+isUrl"></a>
+<a name="Validation+isDefined"></a>
 
-### validation.isUrl(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is a valid URL.
+### validation.isDefined(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is not undefined.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
@@ -267,6 +319,31 @@ Passes if the value is a valid URL.
 
 ### validation.isEmail(message) ⇒ [<code>Validation</code>](#Validation)
 Passes if the value is a valid email address.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isEqual"></a>
+
+### validation.isEqual(obj, message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is equal to the given object.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| obj | <code>Object</code> | The object to compare |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isFalse"></a>
+
+### validation.isFalse(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is false.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
@@ -288,246 +365,10 @@ that are forbidden in file names.
 | --- | --- | --- |
 | message | <code>String</code> | The failure message |
 
-<a name="Validation+isHexColor"></a>
-
-### validation.isHexColor(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is a valid color value in hexadecimal format.
-It may also contain # as first character.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isNumeric"></a>
-
-### validation.isNumeric(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value contains only the characters [0-9] or is of type number.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isString"></a>
-
-### validation.isString(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is a string.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isInt"></a>
-
-### validation.isInt(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is a valid integer string literal or `Number.isSafeInteger(value)` returns true.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
 <a name="Validation+isFloat"></a>
 
 ### validation.isFloat(message) ⇒ [<code>Validation</code>](#Validation)
 Passes if the value is a valid floating point string literal or of type `Number` with a remainder.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isNumber"></a>
-
-### validation.isNumber(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is a valid floating point or integer string literal.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+hasMinLength"></a>
-
-### validation.hasMinLength(minLength, message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value's length is not shorter than minLength.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| minLength | <code>Number</code> | The minimal length of value |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+hasMaxLength"></a>
-
-### validation.hasMaxLength(maxLength, message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value's length is not longer than maxLength.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| maxLength | <code>Number</code> | The maximum length of value |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+hasLengthBetween"></a>
-
-### validation.hasLengthBetween(minLength, maxLength, message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value's length is between the minLength and maxLength.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| minLength | <code>Number</code> | The minimal length of value |
-| maxLength | <code>Number</code> | The maximum length of value |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+hasLength"></a>
-
-### validation.hasLength(length, message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value has the given length.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| length | <code>Number</code> | The required length of value |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isEqual"></a>
-
-### validation.isEqual(obj, message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is equal to the given object.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| obj | <code>Object</code> | The object to compare |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isStrictEqual"></a>
-
-### validation.isStrictEqual(obj, message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is strict equal to the given object.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| obj | <code>Object</code> | The object to compare |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isTrue"></a>
-
-### validation.isTrue(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is true.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isFalse"></a>
-
-### validation.isFalse(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is false.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isDefined"></a>
-
-### validation.isDefined(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is not undefined.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+hasValue"></a>
-
-### validation.hasValue(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is not undefined, not null or the not empty string.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isNotNull"></a>
-
-### validation.isNotNull(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is not null.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isStrictNotNull"></a>
-
-### validation.isStrictNotNull(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is strict not null.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isNull"></a>
-
-### validation.isNull(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is null.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| message | <code>String</code> | The failure message |
-
-<a name="Validation+isStrictNull"></a>
-
-### validation.isStrictNull(message) ⇒ [<code>Validation</code>](#Validation)
-Passes if the value is strict null.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
@@ -547,6 +388,31 @@ Passes if the value is greater than the given number: <code>value > right</code>
 | Param | Type | Description |
 | --- | --- | --- |
 | right | <code>Number</code> | The right number of the numeric comparison. |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isHexColor"></a>
+
+### validation.isHexColor(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is a valid color value in hexadecimal format.
+It may also contain # as first character.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isInt"></a>
+
+### validation.isInt(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is a valid integer string literal or `Number.isSafeInteger(value)` returns true.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
 | message | <code>String</code> | The failure message |
 
 <a name="Validation+isLessThan"></a>
@@ -586,6 +452,127 @@ Passes if the value is not NaN.
 | --- | --- | --- |
 | message | <code>String</code> | The failure message |
 
+<a name="Validation+isNull"></a>
+
+### validation.isNull(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is null.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isNotNull"></a>
+
+### validation.isNotNull(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is not null.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isNumeric"></a>
+
+### validation.isNumeric(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value contains only the characters [0-9] or is of type number.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isNumber"></a>
+
+### validation.isNumber(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is a valid floating point or integer string literal.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isStrictEqual"></a>
+
+### validation.isStrictEqual(obj, message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is strict equal to the given object.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| obj | <code>Object</code> | The object to compare |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isStrictNotNull"></a>
+
+### validation.isStrictNotNull(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is strict not null.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isStrictNull"></a>
+
+### validation.isStrictNull(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is strict null.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isString"></a>
+
+### validation.isString(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is a string.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isTrue"></a>
+
+### validation.isTrue(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is true.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
+<a name="Validation+isUrl"></a>
+
+### validation.isUrl(message) ⇒ [<code>Validation</code>](#Validation)
+Passes if the value is a valid URL.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>String</code> | The failure message |
+
 <a name="Validation+matches"></a>
 
 ### validation.matches(regex, message) ⇒ [<code>Validation</code>](#Validation)
@@ -598,6 +585,19 @@ Passes if the value matched the given regular expression.
 | --- | --- | --- |
 | regex | <code>RegExp</code> | The regular expression to match |
 | message | <code>String</code> | The failure message |
+
+<a name="Validation+optional"></a>
+
+### validation.optional(defaultValue) ⇒ [<code>Validation</code>](#Validation)
+Make the validation optional. If not default is provided,
+the validation will stop and the value is set to the empty string.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| defaultValue | <code>\*</code> | an optional default value for the given validation |
 
 <a name="Validation+passes"></a>
 
@@ -612,6 +612,18 @@ The function receives the value as first argument.
 | --- | --- | --- |
 | func | <code>function</code> | The validation function |
 | message | <code>String</code> | The failure message |
+
+<a name="Validation+toBoolean"></a>
+
+### validation.toBoolean(strictTrue) ⇒ [<code>Validation</code>](#Validation)
+Converts the value to a boolean.
+
+**Kind**: instance method of [<code>Validation</code>](#Validation)  
+**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| strictTrue | <code>Boolean</code> | only return true if value is strict "true" or "1" |
 
 <a name="Validation+toDate"></a>
 
@@ -642,18 +654,6 @@ Converts the value to an integer number or NaN if if parsing failed.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-<a name="Validation+toBoolean"></a>
-
-### validation.toBoolean(strictTrue) ⇒ [<code>Validation</code>](#Validation)
-Converts the value to a boolean.
-
-**Kind**: instance method of [<code>Validation</code>](#Validation)  
-**Returns**: [<code>Validation</code>](#Validation) - This validation instance  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| strictTrue | <code>Boolean</code> | only return true if value is strict "true" or "1" |
-
 <a name="Validation+toValue"></a>
 
 ### validation.toValue(converter) ⇒ [<code>Validation</code>](#Validation)
