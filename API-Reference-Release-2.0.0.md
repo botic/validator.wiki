@@ -183,7 +183,7 @@ and provide various methods for validating its value.
     * [.isTrue(message)](#Validation+isTrue) ⇒ [<code>Validation</code>](#Validation)
     * [.isUrl(message)](#Validation+isUrl) ⇒ [<code>Validation</code>](#Validation)
     * [.matches(regex, message)](#Validation+matches) ⇒ [<code>Validation</code>](#Validation)
-    * [.optional(defaultValue)](#Validation+optional) ⇒ [<code>Validation</code>](#Validation)
+    * [.optional(defaultValue, strict)](#Validation+optional) ⇒ [<code>Validation</code>](#Validation)
     * [.passes(func, message)](#Validation+passes) ⇒ [<code>Validation</code>](#Validation)
     * [.toBoolean(strictTrue)](#Validation+toBoolean) ⇒ [<code>Validation</code>](#Validation)
     * [.toDate(format, locale, timezone, lenient)](#Validation+toDate) ⇒ [<code>Validation</code>](#Validation)
@@ -588,9 +588,9 @@ Passes if the value matched the given regular expression.
 
 <a name="Validation+optional"></a>
 
-### validation.optional(defaultValue) ⇒ [<code>Validation</code>](#Validation)
-Marks the validation of a key as optional. If provided and if a key is not defined, the validation's
-value will be replaced with the `defaultValue`.
+### validation.optional(defaultValue, strict) ⇒ [<code>Validation</code>](#Validation)
+Marks the validation of a key as optional. If provided and if a key is not defined or its value is falsy,
+the validation's value will be replaced with the `defaultValue`.
 
 **Kind**: instance method of [<code>Validation</code>](#Validation)  
 **Returns**: [<code>Validation</code>](#Validation) - This validation instance  
@@ -598,6 +598,7 @@ value will be replaced with the `defaultValue`.
 | Param | Type | Description |
 | --- | --- | --- |
 | defaultValue | <code>\*</code> | an optional default value for the given validation |
+| strict | <code>Boolean</code> | if true, the key's value must be `undefined` to apply the default value,                         otherwise a falsy value will be sufficient to fall back. |
 
 <a name="Validation+passes"></a>
 
